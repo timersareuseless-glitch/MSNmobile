@@ -1,2 +1,15 @@
 # MSNmobile
-A native Android client for the Escargot MSN Messenger network, inspired by Windows Live Messenger 2009.
+
+MSNmobile is an open-source Android client for the Escargot MSN Messenger network.
+
+## Features
+
+- Windows Live Messenger inspired UI
+- Escargot support
+- Contact list
+- Chat
+- Emoticons
+- Display pictures
+- Notifications
+
+## Status : Beta
